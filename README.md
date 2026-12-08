@@ -1,4 +1,6 @@
-**Lab Experiment 4: Bivariate Analysis for Sales Data using Power BI**
+## Lab Experiment 4: Bivariate Analysis for Sales Data using Power BI
+## Name: Sowmiya R
+## Reg No: 212225040420
 
 **Aim**
 
@@ -70,7 +72,7 @@ Create the following measures:
     Analyze the results and identify useful business insights.      
 
 **Output**
-
+<img width="1072" height="612" alt="image" src="https://github.com/user-attachments/assets/07c6ab90-c2ab-43e3-9357-38c2963c0653" />
 
 **Result**
 Thus, the sales data was successfully prepared and analyzed using Power BI. Bivariat
